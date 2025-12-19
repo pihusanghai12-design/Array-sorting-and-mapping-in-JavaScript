@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Click the button to evaluate/execute Javascript code/expression.</p>
+    <button onclick="myFunction()">Answers</button>
+    <p id="Result"></p>
+
+    <script>
+        function myFunction() {
+            var x=30;
+            var y=80;
+            var a= eval("x"+"y") + "<br>";
+            var b= eval("2" * "5") + "<br>";
+            var c= eval("y"-"x") + "<br>";
+
+            var res= a+b+c;
+            document.getElementById("Result").innerHTML=res;
+        }
+
+    </script>
+</body>
+</html>
